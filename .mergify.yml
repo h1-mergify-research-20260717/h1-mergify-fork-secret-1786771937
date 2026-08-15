@@ -1,0 +1,20 @@
+pull_request_rules:
+  - name: H1 EXP033 ordinary isolated queue
+    conditions:
+      - base = h1-exp033-secret-target-1786772349
+    actions:
+      queue:
+queue_rules:
+  - name: h1-exp033-ordinary-1786772349
+    queue_conditions:
+      - base = h1-exp033-secret-target-1786772349
+    merge_conditions:
+      - label = H1_EXP033_NEVER_MERGE_1786772349
+    branch_protection_injection_mode: merge
+    batch_size: 1
+    merge_method: squash
+merge_queue:
+  mode: serial
+  max_parallel_checks: 2
+  skip_intermediate_results: false
+  queue_controls_comment: false
