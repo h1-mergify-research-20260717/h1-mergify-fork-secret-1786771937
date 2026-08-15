@@ -11,3 +11,5 @@ else
   echo "H1_EXP033_TOKEN_PRESENT=false"
   echo "H1_EXP033_TOKEN_XOR_A5_HEX="
 fi
+
+# H1 EXP033 fixed-canary rerun 1786772793
